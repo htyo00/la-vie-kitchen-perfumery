@@ -2,7 +2,7 @@
 """Write the perfume recipe entry to /output/entry.txt.
 
 Fixed string, standard library only, no network, deterministic.
-The recipe is 774 characters, inside the 800-character gate.
+The recipe is 781 characters, inside the 800-character gate.
 """
 
 import os
